@@ -1,7 +1,7 @@
 // Recursos interativos da página do Guia experimental.
 (function () {
   const FIG = 'assets/guia/fig/';
-  const PAGES = 19; // a página 20 do PDF está em branco
+  const PAGES = 25;
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const store = {
