@@ -54,7 +54,7 @@
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© ${new Date().getFullYear()} ToxGen. Conteúdo educacional.</div>
+      <div class="footer-bottom">© ${new Date().getFullYear()} ToxGen. Conteúdo educacional. <span style="white-space:nowrap">· Responsável técnico: Jefferson Lacerda</span></div>
     </div>`;
   document.body.append(footer);
 
